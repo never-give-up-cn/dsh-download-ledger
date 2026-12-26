@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Download ledger",
+    "description": "Records download, install and extract commands, URLs, and destination file paths across all DSH conversations. Browse by conversation or operation type, search commands or paths, and check whether files still exist. Open it from the left sidebar."
+  }
+}
